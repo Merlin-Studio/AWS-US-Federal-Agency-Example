@@ -17,6 +17,8 @@ Generated:    2026-06-13T13:27:14.177742Z
 
 ✉️ **Questions about this example, or need one shaped for your organization?** Write to [intentarcha@gmail.com](mailto:intentarcha@gmail.com?subject=AWS-US-Federal-Agency-Example) — questions, corrections and requests are all welcome.
 
+🏢 **Want Merlin Studio inside your own Google Cloud?** It can be installed in your organization's own GCP environment. Write to [intentarcha@gmail.com](mailto:intentarcha@gmail.com?subject=Merlin%20Studio%20in%20our%20own%20Google%20Cloud) to arrange it.
+
 Profile: **ADVANCED**
 Compliance: **FEDRAMP_MODERATE, FEDRAMP_HIGH, NIST_800_53**
 
@@ -215,5 +217,7 @@ See **DEPLOYMENT_GUIDE.md** for the deploy-and-verify runbook for the LZA pipeli
 ---
 
 ✉️ Questions or feedback: [intentarcha@gmail.com](mailto:intentarcha@gmail.com?subject=AWS-US-Federal-Agency-Example)
+
+🏢 Merlin Studio can be installed in your own Google Cloud environment — [intentarcha@gmail.com](mailto:intentarcha@gmail.com?subject=Merlin%20Studio%20in%20our%20own%20Google%20Cloud).
 
 ⭐ If this saved you time, a star helps others find it.
